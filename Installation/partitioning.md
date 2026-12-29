@@ -47,7 +47,21 @@ Same as above but:
 - Root partition (`/`) must be set as `Bootable`
 - `/boot` is just `Linux`, not `EFI System`
 
+## Filesystem Choice: ext4 or Btrfs
+
+Pick one filesystem before formatting. This page uses **ext4**, the simple default. For snapshots, compression and subvolumes, use **Btrfs** and follow [Btrfs Installation](btrfs.md), which replaces the Formatting, Swap and Mount sections below.
+
+**ext4**
+- **Pros:** Mature and reliable, fast on HDDs and SSDs, simple recovery with common tools, works everywhere.
+- **Cons:** No built-in snapshots, compression or subvolumes. Shrinking requires an offline resize and carries risk.
+
+**Btrfs**
+- **Pros:** Instant snapshots and rollbacks, transparent compression (`zstd`), subvolumes share one pool of free space, checksums catch corruption, native swapfile command.
+- **Cons:** More complex layout and mount options, requires `btrfs-progs`, snapshots do not replace backups, `/boot` on the EFI partition sits outside snapshots, and you maintain scrub and balance yourself.
+
 ## Formatting
+
+The commands below format **ext4**. For Btrfs, use the [Btrfs Installation](btrfs.md) guide instead.
 
 ```bash
 # EFI
