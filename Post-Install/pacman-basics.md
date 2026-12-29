@@ -1,6 +1,6 @@
 <div align="center">
 
-[← Home](../README.md) • [Post-Install](.) • [← AUR Helpers](aur-helpers.md)
+[← Home](../README.md) • [Post-Install](.) • [← AUR Helpers](aur-helpers.md) • [Next: Btrfs Snapshots →](snapshots.md)
 
 </div>
 
