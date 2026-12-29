@@ -81,4 +81,4 @@ The [Arch Wiki](https://wiki.archlinux.org) remains the real reference. These no
 
 ---
 
-*Last updated: August 2026*
+*Last updated: December 2026*
