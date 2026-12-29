@@ -28,7 +28,8 @@ A collection of short, practical guides covering the path from Arch ISO to a usa
 | Guide | What it covers |
 |-------|----------------|
 | [Pre-Install Checklist](Installation/pre-install-checklist.md) | ISO verification, bootable USB, UEFI vs BIOS, getting online |
-| [Partitioning](Installation/partitioning.md) | Disk layouts for UEFI/BIOS, swap, formatting, mounting |
+| [Partitioning](Installation/partitioning.md) | Disk layouts for UEFI/BIOS, filesystem choice, swap, formatting, mounting |
+| [Btrfs Installation](Installation/btrfs.md) | Optional Btrfs layout: subvolumes, compression, swapfile |
 | [Base Install](Installation/base-install.md) | Pacstrap, fstab, arch-chroot, essential packages |
 | [Bootloader](Installation/bootloader.md) | GRUB (UEFI/BIOS), systemd-boot, dual-boot Windows |
 | [Locale & Timezone](Installation/locale-and-timezone.md) | Language, time, hostname, hosts file |
@@ -44,6 +45,7 @@ A collection of short, practical guides covering the path from Arch ISO to a usa
 | [Audio](Post-Install/audio.md) | PipeWire, testing, troubleshooting |
 | [AUR Helpers](Post-Install/aur-helpers.md) | yay/paru, what the AUR is, safety |
 | [Pacman Basics](Post-Install/pacman-basics.md) | Core commands, pacman.conf tweaks, mirrors |
+| [Btrfs Snapshots](Post-Install/snapshots.md) | Snapper, snap-pac, scrub timer |
 
 ---
 
